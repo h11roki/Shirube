@@ -101,7 +101,7 @@ services:
     logging: *logging
 
   caddy:
-    image: caddy:2.10
+    image: caddy:2.11
     environment:
       SITE_DOMAIN: ${SITE_DOMAIN}
     ports:
